@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelBloom — Explore Dream Destinations</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-home">
+  <!-- ==================== NAVIGATION BAR START ==================== -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a href="index.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">&#9992;</span>
+        <span class="brand-name">TravelBloom</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+
+      <div class="nav-search" role="search">
+        <label for="searchInput" class="sr-only">Search travel recommendations</label>
+        <input
+          type="text"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search beach, temple, or country..."
+          autocomplete="off"
+        >
+        <button type="button" id="btnSearch" class="btn btn-primary">Search</button>
+        <button type="button" id="btnClear" class="btn btn-secondary">Clear</button>
+      </div>
+    </nav>
+  </header>
+  <!-- ==================== NAVIGATION BAR END ==================== -->
+
+  <main class="hero-section">
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-layout">
+      <section class="hero-intro" aria-labelledby="hero-title">
+        <span class="eyebrow">Curated Travel Recommendations</span>
+        <h1 id="hero-title">Explore Dream Destinations</h1>
+        <p class="hero-description">
+          Welcome to <strong>TravelBloom</strong>, your personal guide to unforgettable journeys.
+          Discover sun-drenched beaches, timeless sacred temples, and vibrant countries tailored
+          to your curiosity. Use the search bar above to explore curated recommendations with
+          real destination highlights.
+        </p>
+
+        <div class="quick-tags" aria-label="Popular search keywords">
+          <span class="quick-tags-label">Try searching:</span>
+          <button type="button" class="tag-chip" data-query="beach">beach</button>
+          <button type="button" class="tag-chip" data-query="temple">temple</button>
+          <button type="button" class="tag-chip" data-query="country">country</button>
+          <button type="button" class="tag-chip" data-query="Japan">Japan</button>
+          <button type="button" class="tag-chip" data-query="Australia">Australia</button>
+          <button type="button" class="tag-chip" data-query="Brazil">Brazil</button>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#resultsSection" id="exploreBtn" class="btn btn-accent">Start Exploring</a>
+          <a href="about.html" class="btn btn-outline">Meet Our Team</a>
+        </div>
+      </section>
+
+      <section id="resultsSection" class="results-panel" aria-live="polite">
+        <div id="resultsHeader" class="results-header hidden">
+          <h2 id="resultsTitle">Recommended Destinations</h2>
+          <p id="resultsSubtitle" class="results-subtitle"></p>
+        </div>
+
+        <div id="statusMessage" class="status-card">
+          <h3>Ready to Plan Your Next Trip?</h3>
+          <p>
+            Enter a category like <strong>beach</strong>, <strong>temple</strong>, or
+            <strong>country</strong>—or search for a specific country such as
+            <strong>Japan</strong>, <strong>Australia</strong>, or <strong>Brazil</strong>.
+          </p>
+        </div>
+
+        <div id="recommendationResults" class="results-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 TravelBloom. All rights reserved.</p>
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="travel_recommendation.js"></script>
+</body>
+</html>

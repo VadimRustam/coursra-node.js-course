@@ -1,0 +1,95 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "name": "Australia",
+      "imageUrl": "images/sydney.jpg",
+      "description": "Australia blends cosmopolitan coastal cities, dramatic natural wonders, and laid-back outdoor culture—from Sydney's iconic harbor to Melbourne's vibrant arts and coffee scene.",
+      "timeZone": "Australia/Sydney",
+      "cities": [
+        {
+          "name": "Sydney, Australia",
+          "imageUrl": "images/sydney.jpg",
+          "description": "A vibrant harbour city known for the Sydney Opera House, Harbour Bridge, coastal walks, and golden ocean beaches.",
+          "timeZone": "Australia/Sydney"
+        },
+        {
+          "name": "Melbourne, Australia",
+          "imageUrl": "images/melbourne.jpg",
+          "description": "Australia's cultural capital along the Yarra River, celebrated for its street-art laneways, specialty coffee, and riverside skyline.",
+          "timeZone": "Australia/Melbourne"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Japan",
+      "imageUrl": "images/tokyo.jpg",
+      "description": "Japan seamlessly pairs centuries-old shrines and serene gardens with neon-lit skylines, culinary mastery, and high-speed bullet trains connecting its historic and modern cities.",
+      "timeZone": "Asia/Tokyo",
+      "cities": [
+        {
+          "name": "Tokyo, Japan",
+          "imageUrl": "images/tokyo.jpg",
+          "description": "A dynamic metropolis blending futuristic skyscrapers, Tokyo Tower, vibrant neighborhoods, and centuries-old shrines.",
+          "timeZone": "Asia/Tokyo"
+        },
+        {
+          "name": "Kyoto, Japan",
+          "imageUrl": "images/kyoto.jpg",
+          "description": "Japan's former imperial capital, famous for classical wooden temples, thousands of vermilion torii gates at Fushimi Inari, and traditional tea houses.",
+          "timeZone": "Asia/Tokyo"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Brazil",
+      "imageUrl": "images/rio.jpg",
+      "description": "Brazil captivates travelers with lush rainforests, dramatic coastal peaks, samba rhythms, and iconic urban landmarks stretching from Rio de Janeiro to São Paulo.",
+      "timeZone": "America/Sao_Paulo",
+      "cities": [
+        {
+          "name": "Rio de Janeiro, Brazil",
+          "imageUrl": "images/rio.jpg",
+          "description": "A breathtaking coastal city framed by Sugarloaf Mountain, Guanabara Bay, lush rainforest peaks, and world-famous beaches.",
+          "timeZone": "America/Sao_Paulo"
+        },
+        {
+          "name": "São Paulo, Brazil",
+          "imageUrl": "images/sao-paulo.jpg",
+          "description": "South America's largest cultural and financial hub, offering world-class museums, architecture like the Octávio Frias Bridge, and diverse gastronomy.",
+          "timeZone": "America/Sao_Paulo"
+        }
+      ]
+    }
+  ],
+  "temples": [
+    {
+      "id": 1,
+      "name": "Angkor Wat, Cambodia",
+      "imageUrl": "images/angkor-wat.jpg",
+      "description": "A UNESCO World Heritage site and the largest religious monument in the world, renowned for its soaring lotus-bud towers, intricate bas-reliefs, and serene reflecting pools."
+    },
+    {
+      "id": 2,
+      "name": "Kinkaku-ji Temple, Japan",
+      "imageUrl": "images/kinkaku-ji.jpg",
+      "description": "Also known as the Golden Pavilion, this iconic Zen Buddhist temple in Kyoto shimmers in gold leaf above a tranquil mirror pond surrounded by manicured gardens."
+    }
+  ],
+  "beaches": [
+    {
+      "id": 1,
+      "name": "Bora Bora, French Polynesia",
+      "imageUrl": "images/bora-bora.jpg",
+      "description": "An island paradise in the South Pacific famous for its turquoise lagoon, coral reefs, white-sand shores, and luxury overwater bungalows beneath Mount Otemanu."
+    },
+    {
+      "id": 2,
+      "name": "Copacabana Beach, Brazil",
+      "imageUrl": "images/copacabana.jpg",
+      "description": "One of the world's most iconic urban beaches, stretching along Rio de Janeiro's Atlantic coast with its signature wave-patterned promenade and lively atmosphere."
+    }
+  ]
+}
